@@ -13,5 +13,7 @@ Welcome to the WireMaster wiki!
 8. Repeat (5) for multi-byte case. 
 
 # POSSIBLE FEATURES:
+* Internal error count with getter function, counts bus errors not otherwise reported by Wire API
 * Special write() variant that waits for the bus to be clear; possibly with #define switch
+* `#define` switches to allow any GPIO pins to be used for SDA and SCL
 * Adjustable clock speed?
